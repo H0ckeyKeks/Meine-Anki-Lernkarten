@@ -14,4 +14,4 @@ Alternativ können die Lernkarten auch als PDF-Datei heruntergeladen werden.
 3. Datei auswählen und importieren
 
 ## Letzte Aktualisierung
-10.08.2025 - Hochladen der Version 1.0 des Anki-Decks
+11.08.2025 - Hochladen des aktualisierten Anki-Decks und der aktualisierten PDF-Datei
